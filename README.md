@@ -1,7 +1,7 @@
 # Three Men's Morris
 
-![Game Screenshot](three_men's_morris.png) *(optional: add screenshot later)*
-
+![Game Screenshot](three_men's_morris.png) 
+### **Live Demo: [https://lineuptrio.web.app/](https://lineuptrio.web.app/)**
 A classic strategy board game implementation with responsive design and computer opponent.
 
 ## Game Rules
